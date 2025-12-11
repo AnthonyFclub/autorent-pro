@@ -1,4 +1,4 @@
-// Backend Example for AutoRent Pro - Mercado Pago Integration
+// Backend Example for SamuelitoRentPro - Mercado Pago Integration
 // This is a Node.js/Express server example
 
 const express = require('express');
@@ -217,7 +217,7 @@ app.use(express.static('public'));
 
 // Start server
 app.listen(PORT, () => {
-    console.log(`🚀 AutoRent Pro Backend running on port ${PORT}`);
+    console.log(`🚀 SamuelitoRentPro Backend running on port ${PORT}`);
     console.log(`📝 Webhook URL: http://localhost:${PORT}/api/webhook`);
     console.log(`⚠️  Remember to configure your Mercado Pago Access Token!`);
 });

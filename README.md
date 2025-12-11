@@ -1,4 +1,4 @@
-# AutoRent Pro - Sitio Web de Alquiler de Autos
+# SamuelitoRentPro - Sitio Web de Alquiler de Autos
 
 Sitio web profesional y moderno para alquiler de vehículos de lujo con integración de Mercado Pago.
 
@@ -244,4 +244,4 @@ Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 
 ---
 
-**Desarrollado con ❤️ para AutoRent Pro**
+**Desarrollado con ❤️ para SamuelitoRentPro**

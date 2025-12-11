@@ -1,4 +1,4 @@
-# AutoRent Pro - Quick Start Guide
+# SamuelitoRentPro - Quick Start Guide
 
 ## 🚀 Get Started in 3 Steps
 
