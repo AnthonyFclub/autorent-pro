@@ -1,0 +1,32 @@
+{
+  "name": "autorent-pro",
+  "version": "1.0.0",
+  "description": "Professional car rental website with Mercado Pago integration",
+  "main": "backend-example.js",
+  "scripts": {
+    "start": "node backend-example.js",
+    "dev": "nodemon backend-example.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "car-rental",
+    "mercado-pago",
+    "payment",
+    "booking"
+  ],
+  "author": "AutoRent Pro",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mercadopago": "^1.5.17",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
